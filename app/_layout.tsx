@@ -37,12 +37,7 @@ export default function RootLayout() {
             },
           }}
         />
-        <Stack.Screen
-          name='about'
-          options={{
-            headerShown: false,
-          }}
-        />
+
         <Stack.Screen
           name='dashboard'
           options={{
@@ -54,7 +49,7 @@ export default function RootLayout() {
             },
             headerRight: () => <Text>Logout</Text>,
             headerBackVisible: false,
-            gestureEnabled: false,
+            gestureEnabled: false, // ios
           }}
         />
         <Stack.Screen
@@ -79,7 +74,7 @@ export default function RootLayout() {
           name='about'
           options={{
             headerShown: true,
-            headerBackVisible:false,
+            headerBackVisible: false,
             headerTitleStyle: { color: "black" },
             headerTitle: "Profile",
             headerStyle: {
